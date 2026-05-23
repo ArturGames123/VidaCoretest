@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VidaRandom FNAF</title>
+
+<style>
+body{
+    background:black;
+    color:white;
+    font-family:Arial,sans-serif;
+    text-align:center;
+    margin:0;
+}
+
+h1{
+    background:#111;
+    margin:0;
+    padding:15px;
+}
+
+.box{
+    border:2px solid white;
+    margin:8px;
+    padding:10px;
+}
+
+button{
+    padding:10px;
+    margin:4px;
+    font-size:15px;
+}
+
+#fala{
+    background:#003366;
+    padding:10px;
+    margin:10px;
+    border-radius:10px;
+}
+
+#camera{
+    display:none;
+    border:2px solid red;
+    margin:10px;
+    padding:10px;
+}
+
+#jumpscare{
+    position:fixed;
+    inset:0;
+    background:red;
+    color:white;
+    display:none;
+    justify-content:center;
+    align-items:center;
+    font-size:60px;
+    z-index:999;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🌙💀 VidaRandom FNAF</h1>
+
+<div class="box">
+👩 Bianca: Dormindo 😴
+</div>
+
+<div class="box">
+😴 Gabriela: Dormindo 😴
+</div>
+
+<div class="box" id="bebe">
+👶 Jasmin: Dormindo 😴
+</div>
+
+<div class="box" id="cachorra">
+🐶 Cachorra: Calma
+</div>
+
+<div class="box">
+🌙 Noite:
+<span id="noite">1</span>
+</div>
+
+<div class="box">
+🔋 Energia:
+<span id="energia">100</span>%
+</div>
+
+<div class="box">
+🕛 Hora:
+<span id="hora">00:00</span>
+</div>
+
+<div id="fala">
+👶 ...
+</div>
+
+<p id="status"></p>
+
+<button onclick="abrirCamera()">📷 Câmera</button>
+<button onclick="togglePorta()">🚪 Porta</button>
+<button onclick="toggleMascara()">🎭 Máscara</button>
+<button onclick="abrirModMenu()">🧪 MOD MENU</button>
+
+<br>
+
+<button onclick="darMamadeira()">🍼 Mamadeira</button>
+<button onclick="darPapa()">🥣 Papa</button>
+<button onclick="trocarFralda()">💩 Fralda</button>
+<button onclick="passarPomada()">🧴 Pomada</button>
+<button onclick="passarTalco()">🌿 Talco</button>
+
+<br>
+
+<button onclick="segurarJasmin()">🤱 Segurar Jasmin</button>
+<button onclick="soltarJasmin()">🛏️ Soltar Jasmin</button>
+<button onclick="resgatarBebe()">⚠️ Resgatar Bebê</button>
+
+<div id="camera">
+📷 Câmera ativa...
+</div>
+
+<div id="jumpscare">
+🐶💀
+</div>
+
+<script src="vidarandomjs.js"></script>
+
+</body>
+</html>
+
